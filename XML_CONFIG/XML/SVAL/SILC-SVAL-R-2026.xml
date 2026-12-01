@@ -4240,7 +4240,7 @@
 			<flag>(-7,-3,-1,1)</flag>
                         <na flag="-3"/>
                         <na flag="-7"/>
-			<label>Feeling discriminated in public spaces (shop, café, restaurants, leisure facilities, etc.)</label>
+			<label>Feeling discriminated in public spaces (shop, cafe, restaurants, leisure facilities, etc.)</label>
 </variable>
 <variable id="RC370">
 			<req>Y</req>
@@ -4933,6 +4933,7 @@
 	</hh_membership_status>
 
 </SVAL>
+
 
 
 
