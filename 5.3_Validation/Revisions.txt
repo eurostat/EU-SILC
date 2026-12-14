@@ -2,6 +2,10 @@
 ### Revision History ###
 ########################
 
+Ver 6.0.3 [Internal]+[Github]
+14 December 2026 15:00
+-448: Configuration file SILC-SVAL-R-2026.xml - HI114 label - quotation marks were causing errors due to formatting issues. Label corrected to remove quotation marks.
+
 Ver 6.0.2 [Internal]+[Github]
 01 December 2026 12:00
 -447: Configuration file SILC-SVAL-R-2026.xml - Correction of an issue with description of variable PC360. The word "café" in the label was causing errors when parsing the file; replaced with "cafe".
