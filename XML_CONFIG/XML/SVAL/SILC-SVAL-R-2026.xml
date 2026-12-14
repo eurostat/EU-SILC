@@ -4401,7 +4401,7 @@
                 <na flag="-2">HI090=0</na>
                 <disp flag="-2">HI090</disp>
                 <na flag="-7"/>
-                <label>Loans (excluding mortgages on purchase of main residence) taken using ‘buy now pay later’ or -in-store credit/loan instalment purchase from the seller</label>
+                <label>Loans (excluding mortgages on purchase of main residence) taken using buy now pay later or -in-store credit/loan instalment purchase from the seller</label>
         </variable>
         <variable id="HI115">
                 <req>Y</req>
@@ -4933,6 +4933,7 @@
 	</hh_membership_status>
 
 </SVAL>
+
 
 
 
